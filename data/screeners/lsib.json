@@ -1,7 +1,14 @@
 {
   "screener": "LSIB",
-  "generatedAt": "2026-12-02T08:29:15.008444+00:00",
+  "generatedAt": "2026-12-03T13:07:25.907339+00:00",
   "totalScanned": 3468,
-  "matchCount": 0,
-  "results": []
+  "matchCount": 1,
+  "results": [
+    {
+      "symbol": "MACPOWER",
+      "close": 2504.8,
+      "pctChange5dAgo": -0.94,
+      "weeklyPctChange": 20.3
+    }
+  ]
 }
